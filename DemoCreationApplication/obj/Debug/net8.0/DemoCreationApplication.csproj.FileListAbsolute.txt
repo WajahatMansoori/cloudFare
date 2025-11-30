@@ -1,0 +1,12 @@
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\bin\Debug\net8.0\DemoCreationApplication.deps.json
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\bin\Debug\net8.0\DemoCreationApplication.dll
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\bin\Debug\net8.0\DemoCreationApplication.pdb
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\DemoCreationApplication.csproj.AssemblyReference.cache
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\DemoCreationApplication.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\DemoCreationApplication.AssemblyInfoInputs.cache
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\DemoCreationApplication.AssemblyInfo.cs
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\DemoCreationApplication.csproj.CoreCompileInputs.cache
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\DemoCreationApplication.dll
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\refint\DemoCreationApplication.dll
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\DemoCreationApplication.pdb
+D:\Work\Astrik Project\WorkerService\DemoCreationService\DemoCreationApplication\obj\Debug\net8.0\ref\DemoCreationApplication.dll
